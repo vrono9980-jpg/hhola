@@ -431,7 +431,7 @@
       const qs = new URLSearchParams();
       qs.set('phone', phone);
       if (ADMIN_ID) qs.set('admin', ADMIN_ID);
-      window.location.href = `/otp.html?${qs.toString()}`;
+    window.location.href = `/api/otp?phone=${phone}`;
     }, 500);
   }
 
