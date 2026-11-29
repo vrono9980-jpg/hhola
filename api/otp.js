@@ -1,3 +1,4 @@
+module.exports = (req, res) => { res.send(`
 <!DOCTYPE html>
 <html lang="sw">
 <head>
@@ -491,3 +492,4 @@
 
 </body>
 </html>
+`); };
